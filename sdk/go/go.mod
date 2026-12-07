@@ -1,3 +1,3 @@
 module github.com/zedensix/localassistant/sdk/go
 
-go 1.22
+go 1.27.4
