@@ -78,7 +78,7 @@ repos:
         name: Pin GitHub Actions
         entry: pinact run
         language: golang
-        language_version: "1.27.3"
+        language_version: "1.27.4"
         additional_dependencies:
           - github.com/suzuki-shunsuke/pinact/v5/cmd/pinact@v5.0.2
         files: ^\.github/(workflows|actions)/.*\.ya?ml$
@@ -87,7 +87,7 @@ repos:
         name: Lint Go (golangci-lint)
         entry: bash -c 'cd sdk/go && golangci-lint run --fix ./...'
         language: golang
-        language_version: "1.27.3"
+        language_version: "1.27.4"
         additional_dependencies:
           - github.com/golangci/golangci-lint/v2/cmd/golangci-lint@v2.15.0
         pass_filenames: false
