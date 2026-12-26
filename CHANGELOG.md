@@ -1,5 +1,7 @@
 # Changelog
 
+## [1.0.18](https://github.com/zedensix/localassistant/compare/v1.0.17...v1.0.18) (2026-12-26)
+
 ## [1.0.17](https://github.com/zedensix/localassistant/compare/v1.0.16...v1.0.17) (2026-12-08)
 
 ### Bug Fixes
