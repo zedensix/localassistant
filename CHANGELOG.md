@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.0.17](https://github.com/zedensix/localassistant/compare/v1.0.16...v1.0.17) (2026-12-08)
+
+### Bug Fixes
+
+* **ci:** run the Go hooks on 1.27.4 to match go.mod (#21) ([339534d](https://github.com/zedensix/localassistant/commit/339534d1add033e35327fa4dba272ebfd1d1ab8c))
+
 ## [1.0.16](https://github.com/zedensix/localassistant/compare/v1.0.15...v1.0.16) (2026-11-27)
 
 ### Features
